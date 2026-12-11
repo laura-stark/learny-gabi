@@ -17,7 +17,7 @@ window.LEARNY = {
      Beispiel: { id: 'xy', name: 'Fachname', sem: 1, exam: '2027-01-31', file: 'data-xy.js' } */
   subjects: [
     { id: 'm1', name: 'Modul 1 · Grundlagen', sem: 1, file: 'data-m1.js' },
-    { id: 'm2', name: 'Modul 2', sem: 1 },
+    { id: 'm2', name: 'Modul 2 · Nervensystem', sem: 1, file: 'data-m2.js' },
     { id: 'm3', name: 'Modul 3', sem: 1 },
     { id: 'm4', name: 'Modul 4', sem: 1 },
     { id: 'm5', name: 'Modul 5', sem: 1 },
